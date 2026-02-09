@@ -9,9 +9,9 @@
         <span>Bienvenue,</span> {{ $route.query.name }}
       </h1>
       <h1 v-else class="fade-in">Welcome visitor</h1>
-      
+
       <div class="separator"></div>
-      
+
       <h2>Découvrez l'univers de nos catalogues</h2>
       <p class="subtitle">L'élégance et le style à portée de main.</p>
     </header>
@@ -22,8 +22,9 @@
     </section>
 
     <div class="action-area">
-      <router-link to="/" class="logout-btn">Déconnexion</router-link>
+      <router-link to="/" class="logout-btn" @click="$router.back()">Déconnexion</router-link>
     </div>
+
   </div>
 </template>
 
@@ -46,8 +47,10 @@
 }
 
 h1 {
-  font-size: clamp(40px, 8vw, 80px); /* Adaptatif selon l'écran */
-  font-family: 'Playfair Display', serif; /* Un style luxueux si dispo */
+  font-size: clamp(40px, 8vw, 80px);
+  /* Adaptatif selon l'écran */
+  font-family: 'Playfair Display', serif;
+  /* Un style luxueux si dispo */
   margin-bottom: 10px;
   text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
 }
@@ -63,7 +66,8 @@ h1 span {
 .separator {
   width: 60px;
   height: 3px;
-  background: #66bb6a; /* Rappel de ta navbar */
+  background: #66bb6a;
+  /* Rappel de ta navbar */
   margin: 20px auto;
 }
 
@@ -112,7 +116,8 @@ h2 {
   background: transparent;
   color: white;
   border: 1px solid white;
-  border-radius: 0; /* Look luxe : angles droits */
+  border-radius: 0;
+  /* Look luxe : angles droits */
   font-size: 14px;
   font-weight: bold;
   text-transform: uppercase;
@@ -137,6 +142,7 @@ h2 {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
